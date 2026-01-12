@@ -25,116 +25,111 @@
                                 </div>
                                 <div class="col-12 col-sm-4">
                                     <div class="form-group local-forms">
-                                        <label>Nome( <span style="color: #ccc">Sem Apelido</span> )
+                                        <label>Nome completo( <span style="color: #ccc">Com Apelido</span> )
                                             <span class="login-danger">*</span></label>
                                         <input class="form-control" type="text" placeholder="Enter First Name" />
                                     </div>
                                 </div>
+                                
                                 <div class="col-12 col-sm-4">
                                     <div class="form-group local-forms">
-                                        <label>Apelido
-                                            <span class="login-danger">*</span></label>
-                                        <input class="form-control" type="text" placeholder="Enter First Name" />
-                                    </div>
-                                </div>
-                                <div class="col-12 col-sm-4">
-                                    <div class="form-group local-forms">
-                                        <label>Gender <span class="login-danger">*</span></label>
+                                        <label>Genero <span class="login-danger">*</span></label>
                                         <select class="form-control select">
-                                            <option>Select Gender</option>
-                                            <option>Female</option>
-                                            <option>Male</option>
-                                            <option>Others</option>
+                                            <option>Selecione o genero</option>
+                                            <option>Feminino</option>
+                                            <option>Masculino</option>
                                         </select>
                                     </div>
                                 </div>
                                 <div class="col-12 col-sm-4">
                                     <div class="form-group local-forms calendar-icon">
-                                        <label>Date Of Birth
+                                        <label>Idade
                                             <span class="login-danger">*</span></label>
-                                        <input class="form-control datetimepicker" type="text"
-                                            placeholder="DD-MM-YYYY" />
+                                        <input class="form-control " type="text"
+                                            placeholder="DD" />
                                     </div>
                                 </div>
                                 <div class="col-12 col-sm-4">
                                     <div class="form-group local-forms">
-                                        <label>Roll </label>
+                                        <label>Contacto </label>
                                         <input class="form-control" type="text" placeholder="Enter Roll Number" />
                                     </div>
                                 </div>
                                 <div class="col-12 col-sm-4">
                                     <div class="form-group local-forms">
-                                        <label>Blood Group
-                                            <span class="login-danger">*</span></label>
+                                        <label>Morada </label>
+                                        <input class="form-control" type="text" placeholder="Onde Vive?" />
+                                    </div>
+                                </div>
+                                 
+                                <div class="col-12 col-sm-4">
+                                    <div class="form-group local-forms">
+                                        <label>Grupo Sanguineo
+                                            <span class="login-danger"></span></label>
                                         <select class="form-control select">
-                                            <option>Please Select Group</option>
+                                            <option> Selecione o Grupo</option>
                                             <option>B+</option>
                                             <option>A+</option>
                                             <option>O+</option>
+                                            <option>O-</option>
                                         </select>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <h5 class="form-title student-info">
+                                        Sinais Vitais
+                                        <span><a href="javascript:;"><i class="feather-more-vertical"></i></a></span>
+                                    </h5>
+                                </div>
+                                <div class="col-12 col-sm-4">
+                                    <div class="form-group local-forms">
+                                        <label>Temperatura<span class="login-danger"></span></label>
+                                        <input class="form-control" type="text" placeholder="Temperatura"/>
                                     </div>
                                 </div>
                                 <div class="col-12 col-sm-4">
                                     <div class="form-group local-forms">
-                                        <label>Religion <span class="login-danger">*</span></label>
+                                        <label>Pressão Arterial<span class="login-danger"></span></label>
+                                        <input class="form-control" type="text" placeholder="pressão arterial"/>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-sm-4">
+                                    <div class="form-group local-forms">
+                                        <label>Frequência Cardiaca<span class="login-danger"></span></label>
+                                        <input class="form-control" type="text" placeholder="frequencia cardiaca"/>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-sm-4">
+                                    <div class="form-group local-forms">
+                                        <label>Saturação de oxigenio<span class="login-danger"></span></label>
+                                        <input class="form-control" type="text" placeholder="Oxigenio"/>
+                                    </div>
+                                </div>
+
+                                <div class="col-12">
+                                    <h5 class="form-title student-info">
+                                        Triagem
+                                        <span><a href="javascript:;"><i class="feather-more-vertical"></i></a></span>
+                                    </h5>
+                                </div>
+                                <div class="col-12 col-sm-4">
+                                    <div class="form-group local-forms">
+                                        <label>Nivel de Risco <span class="login-danger">*</span></label>
                                         <select class="form-control select">
-                                            <option>Please Select Religion</option>
-                                            <option>Hindu</option>
-                                            <option>Christian</option>
-                                            <option>Others</option>
+                                            <option disabled>Selecione</option>
+                                            <option>Vermelho</option>
+                                            <option>Laranja</option>
+                                            <option>Verde</option>
                                         </select>
                                     </div>
                                 </div>
-                                <div class="col-12 col-sm-4">
+                                 <div class="col-12 col-sm-4">
                                     <div class="form-group local-forms">
-                                        <label>E-Mail <span class="login-danger">*</span></label>
-                                        <input class="form-control" type="text" placeholder="Enter Email Address" />
+                                        <label>Principais Sintomas<span class="login-danger">*</span></label>
+                                        <textarea class="form-control" type="text" placeholder="Descrição das dores do paciente"></textarea>
                                     </div>
                                 </div>
-                                <div class="col-12 col-sm-4">
-                                    <div class="form-group local-forms">
-                                        <label>Class <span class="login-danger">*</span></label>
-                                        <select class="form-control select">
-                                            <option>Please Select Class</option>
-                                            <option>12</option>
-                                            <option>11</option>
-                                            <option>10</option>
-                                        </select>
-                                    </div>
-                                </div>
-                                <div class="col-12 col-sm-4">
-                                    <div class="form-group local-forms">
-                                        <label>Section <span class="login-danger">*</span></label>
-                                        <select class="form-control select">
-                                            <option>Please Select Section</option>
-                                            <option>B</option>
-                                            <option>A</option>
-                                            <option>C</option>
-                                        </select>
-                                    </div>
-                                </div>
-                                <div class="col-12 col-sm-4">
-                                    <div class="form-group local-forms">
-                                        <label>Admission ID </label>
-                                        <input class="form-control" type="text" placeholder="Enter Admission ID" />
-                                    </div>
-                                </div>
-                                <div class="col-12 col-sm-4">
-                                    <div class="form-group local-forms">
-                                        <label>Phone </label>
-                                        <input class="form-control" type="text" placeholder="Enter Phone Number" />
-                                    </div>
-                                </div>
-                                <div class="col-12 col-sm-4">
-                                    <div class="form-group students-up-files">
-                                        <label>Upload Student Photo (150px X 150px)</label>
-                                        <div class="uplod">
-                                            <label class="file-upload image-upbtn mb-0">
-                                                Choose File <input type="file" />
-                                            </label>
-                                        </div>
-                                    </div>
-                                </div>
+                                
                                 <div class="col-12">
                                     <div class="student-submit">
                                         <button type="submit" class="btn btn-primary">
